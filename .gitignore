@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Shopify CLI
+.shopify/
+shopify.app.toml
+
+# Shopify Theme Check
+.theme-check.yml
+
+# Node / npm (if using build tools)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.env
+.env.local
+
+# Build output
+dist/
+build/
+
+# Shopify secrets / config
+config/settings_data.json   # Optional — exclude if you don't want live settings tracked
+*.pem
+*.key
